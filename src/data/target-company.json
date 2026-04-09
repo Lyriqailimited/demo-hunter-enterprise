@@ -1,0 +1,45 @@
+{
+  "proposal": {
+    "label": "Proposal",
+    "title": "Hunter Enterprise Proposal",
+    "description": "BPO AI is a managed AI caller platform that deploys autonomous voice agents for contact centers and BPO operations.",
+    "documentLabel": "Proposal Document",
+    "documentTitle": "Hunter Enterprise — Transforming Your Contact Center with Autonomous Voice Agents",
+    "documentDescription": "A comprehensive proposal outlining how BPO AI's autonomous voice agents can reduce contact center costs by up to 91% for Hunter Enterprise.",
+    "documentUrl": "https://res.cloudinary.com/djeflt2qo/raw/upload/v1775768706/proposal_docs/hunter_1775768704.pdf",
+    "documentType": "pdf",
+    "openDocumentCta": {
+      "label": "Open proposal",
+      "href": "https://res.cloudinary.com/djeflt2qo/raw/upload/v1775768706/proposal_docs/hunter_1775768704.pdf"
+    },
+    "knowledgeBaseLabel": "Proposal Document"
+  },
+  "recipient": {
+    "label": "Receiving company",
+    "name": "Hunter Enterprise",
+    "logoUrl": "",
+    "logoAlt": "Hunter Enterprise logo",
+    "website": "hunterenterpriseservices.com",
+    "industry": "Enterprise Services",
+    "contactName": "Decision Maker",
+    "contactRole": "Operations Lead",
+    "summary": "Hunter Enterprise is being presented with BPO AI's managed voice agent platform to automate high-volume contact center operations with 84-91% cost reduction.",
+    "highlights": [
+      "8 specialized AI voice agents covering inbound support, outbound SDR, appointments, collections, onboarding, surveys, winback, and escalation routing",
+      "84-91% cost reduction vs traditional human agents with 14-21 business day deployment",
+      "SOC 2 Type II, PCI-DSS Level 1, HIPAA BAA, GDPR, and TCPA/FDCPA compliance built in"
+    ]
+  },
+  "theme": {
+    "background": "#000000",
+    "backgroundSecondary": "#0a0a0a",
+    "surface": "rgba(15, 15, 15, 0.82)",
+    "surfaceStrong": "#09090b",
+    "text": "#ffffff",
+    "muted": "#bfbfbf",
+    "primary": "#3B82F6",
+    "primarySoft": "rgba(59, 130, 246, 0.18)",
+    "accent": "#2563EB",
+    "border": "rgba(255, 255, 255, 0.08)"
+  }
+}

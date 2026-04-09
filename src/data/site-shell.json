@@ -1,0 +1,157 @@
+{
+  "meta": {
+    "title": "Hunter Enterprise | AI Receptionist Demo",
+    "description": "BPO AI deploys autonomous voice agents for contact centers — 84-91% cost reduction, 14-21 day deployment, full compliance built in."
+  },
+  "announcement": {
+    "label": "AI Demo",
+    "text": "See how autonomous voice agents can transform Hunter Enterprise's contact center operations."
+  },
+  "brand": {
+    "name": "LYRIQ",
+    "tagline": "AI infrastructure for BPOs and enterprises.",
+    "cta": { "label": "Request a demo", "href": "#hero" }
+  },
+  "navigation": [
+    { "label": "Hero", "href": "#hero" },
+    { "label": "Agent", "action": "open_agent" }
+  ],
+  "footer": {
+    "caption": "Powered by LYRIQ AI — AI infrastructure for BPOs and enterprises.",
+    "copyright": "\u00a9 2026 LYRIQ"
+  },
+  "theme": {
+    "background": "#000000",
+    "backgroundSecondary": "#0a0a0a",
+    "surface": "rgba(15, 15, 15, 0.82)",
+    "surfaceStrong": "#09090b",
+    "text": "#ffffff",
+    "muted": "#bfbfbf",
+    "primary": "#f752ae",
+    "primarySoft": "rgba(247, 82, 174, 0.18)",
+    "accent": "#c82882",
+    "border": "rgba(255, 255, 255, 0.08)"
+  },
+  "hero": {
+    "id": "hero",
+    "type": "hero",
+    "layout": "proposal-workspace",
+    "eyebrow": "Proposal",
+    "title": "Hunter Enterprise — AI Receptionist",
+    "description": "Transforming Your Contact Center with Autonomous Voice Agents",
+    "primaryCta": { "label": "Open proposal", "href": "#hero" },
+    "secondaryCta": { "label": "Visit LYRIQ", "href": "https://lyriq.ai" }
+  },
+  "sections": [
+    {
+      "id": "metrics",
+      "type": "metrics",
+      "items": [
+        { "value": "84-91%", "label": "Cost reduction vs human agents" },
+        { "value": "286%", "label": "ROI with 4.2-month payback" },
+        { "value": "8", "label": "Specialized AI voice agents" },
+        { "value": "14-21 days", "label": "Deployment timeline" }
+      ]
+    },
+    {
+      "id": "bento",
+      "type": "bento",
+      "eyebrow": "Contact Center AI",
+      "headline": "Autonomous voice agents that eliminate 60-70% of routine calls",
+      "description": "BPO AI's managed platform handles high-volume, low-complexity interactions autonomously while routing complex calls to human specialists via warm handoff.",
+      "items": [
+        { "icon": "Sparkles", "accent": "Intelligent", "title": "Inbound Support Agent", "description": "Tier-1 customer service handling account inquiries, billing, and order status — autonomously resolving 65-75% of inbound volume.", "span": "wide" },
+        { "icon": "Mic", "accent": "Voice AI", "title": "Outbound SDR Agent", "description": "Cold and warm prospecting with lead qualification and discovery call booking at a 9.2% connection-to-meeting rate.", "span": "normal" },
+        { "icon": "ShieldCheck", "accent": "Compliant", "title": "Collections Agent", "description": "TCPA/FDCPA-compliant outbound collections at $0.04-0.09 cost per dollar collected.", "span": "normal" },
+        { "icon": "Rocket", "accent": "Fast", "title": "Appointment Setting", "description": "Outbound scheduling, confirmation, and reschedule recovery delivering 18-24% show rate improvement.", "span": "normal" }
+      ]
+    },
+    {
+      "id": "showcase",
+      "type": "showcase",
+      "eyebrow": "Use Cases",
+      "headline": "How AI voice agents fit into Hunter Enterprise's operations",
+      "description": "Purpose-built agents for every stage of the customer lifecycle, from first contact to retention and winback.",
+      "items": [
+        { "title": "Tier-1 Inbound Automation", "description": "Handle account inquiries, billing questions, and order status checks autonomously — reducing average handle time from 7.1 to 2.9 minutes.", "tags": ["Inbound Support", "Cost Savings"] },
+        { "title": "Outbound Lead Qualification", "description": "AI-driven prospecting that books 187 qualified meetings per month versus 74 with human-only teams, at $24 per meeting instead of $118.", "tags": ["SDR", "Pipeline Growth"] },
+        { "title": "Appointment & No-Show Recovery", "description": "Automated scheduling and confirmation calls that reduce no-show rates from 22% to 9%, recovering $87,000+ in monthly revenue.", "tags": ["Healthcare", "Revenue Recovery"] }
+      ]
+    },
+    {
+      "id": "testimonials",
+      "type": "testimonials",
+      "eyebrow": "Proof Points",
+      "headline": "Real results from AI voice agent deployments",
+      "description": "Case studies from organizations that deployed BPO AI's managed voice platform.",
+      "items": [
+        { "text": "68% of inbound volume handled without human intervention. Average handle time dropped from 7.1 to 2.9 minutes, saving $312,000 annually with CSAT at 4.2/5.0.", "name": "Regional Insurance Provider", "role": "Inbound Support Deployment" },
+        { "text": "187 qualified meetings in Month 2 versus 74 human-only. Cost per meeting dropped from $118 to $24, generating $2.3M in pipeline within 60 days.", "name": "B2B SaaS Company", "role": "Outbound SDR Deployment" },
+        { "text": "No-show rate reduced from 22% to 9%. 58% of cancellations rebooked within 24 hours, recovering over $87,000 per month in revenue.", "name": "Healthcare Network", "role": "Appointment Setting (6 clinics)" }
+      ]
+    },
+    {
+      "id": "pricing",
+      "type": "pricing",
+      "eyebrow": "Pricing",
+      "headline": "Transparent, predictable pricing with no per-seat licenses",
+      "description": "Choose the tier that matches your call volume. All plans include managed service — model training, voice tuning, CRM integration, and compliance are handled for you.",
+      "tiers": [
+        {
+          "name": "Growth",
+          "price": "$5,999",
+          "cadence": "/month",
+          "featured": false,
+          "description": "20,000 minutes, 5 agent types. Ideal for mid-size operations scaling AI across multiple use cases.",
+          "cta": { "label": "Start Growth pilot", "href": "#hero" },
+          "points": [
+            "20,000 included minutes/month",
+            "5 specialized agent types",
+            "$0.038/min overage rate",
+            "30-day pilot available",
+            "14-21 business day deployment"
+          ]
+        },
+        {
+          "name": "Scale",
+          "price": "$12,999",
+          "cadence": "/month",
+          "featured": true,
+          "description": "60,000 minutes, all 8 agent types. Built for enterprise contact centers displacing 20+ human agents.",
+          "cta": { "label": "Schedule discovery call", "href": "#hero" },
+          "points": [
+            "60,000 included minutes/month",
+            "All 8 specialized agent types",
+            "$0.033/min overage rate",
+            "Custom voice persona included",
+            "Quarterly custom agent workflows"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "eyebrow": "FAQ",
+      "headline": "Common questions about BPO AI",
+      "description": "Everything you need to know about deploying autonomous voice agents.",
+      "items": [
+        { "question": "Will callers know they're talking to AI?", "answer": "Optionally — the assistant can disclose as AI or present as a named assistant. Trust and completion rates are not meaningfully different when AI is disclosed." },
+        { "question": "What happens when AI doesn't know the answer?", "answer": "Graceful escalation with warm handoff — the human agent receives the caller's name, intent, and full conversation summary. No repeat questioning." },
+        { "question": "Can we use existing phone numbers?", "answer": "Yes — BPO AI supports number porting or SIP trunking integration with your existing telephony provider." },
+        { "question": "How are accents handled?", "answer": "Models are trained on diverse accent data. Accent-specific fine-tuning is available at no additional cost on Scale and Enterprise tiers." },
+        { "question": "What is the data retention policy?", "answer": "90 days by default, configurable from 30 days to 7 years. Full deletion within 30 days of contract termination." }
+      ]
+    },
+    {
+      "id": "cta",
+      "type": "cta",
+      "eyebrow": "Ready?",
+      "title": "See the AI receptionist in action",
+      "description": "Talk directly to the AI assistant built for Hunter Enterprise. No sign-up required.",
+      "primaryCta": { "label": "Start the demo", "href": "#hero" },
+      "secondaryCta": { "label": "Visit LYRIQ", "href": "https://lyriq.ai" },
+      "note": "Powered by LYRIQ AI — enterprise voice AI infrastructure."
+    }
+  ]
+}
